@@ -1,15 +1,10 @@
 ---
 title: Doing creative work in organisations that weren’t built for it
-date: 2026-11-11
+date: 2026-11-28
 layout: layouts/post.njk
-# DRAFT: held back until the Leading Design organisers approve it.
-# To publish, delete the next two lines.
-permalink: false
-eleventyExcludeFromCollections: true
-
 ---
 
-Notes from my talk at Leading Design London, 11 November 2026. Slides and speaker notes, lightly edited for reading.
+I spoke at <a href="https://leadingdesign.com/conferences/london-2026/">Leading Design London</a> this year and had a great couple of days at the Barbican with the team. Here are the notes and slides from my talk. You will be able to watch it in full at <a href="https://ondemand.leadingdesign.com/">Leading Design On Demand</a> really soon.
 
 
 <figure class="slide">
@@ -20,19 +15,18 @@ Hello, I’m Kuba, and I’ll be talking today about doing creative work in orga
 
 I’m a designer. The job of a designer is creative because it involves making, inventing, producing
 
-I do it because I love how it feels to hold or use a thing that I made with other people, which encapsulates a million decisions and ideas
+I do it because I like how it feels to hold or use a thing that I made with other people
 
-I do it because I want the things that we interact with in everyday life to be ‘good’, to solve real problems, to feel amazing to interact with
+I also do it because I want the things that we interact with in everyday life to be good, to solve real problems, to feel amazing to interact with
 
-I have a benchmark of what ‘good’ looks like, informed by lots of experience, design training, understanding human behaviour
+I have a benchmark of what good looks like, informed by lots of experience, design training, understanding human behaviour
 
-I sell my services to the UK government, and I’m passionate about how to make institutions like this better places to do design in, and I think it’s absolutely vital that we do if we want technology to work for people
+I sell my design services to the UK government, and I’m passionate about how to make institutions like this better places to do design in. I think it’s absolutely vital that we do if we want technology to work for people
 
 First though, we all need to ask ourselves – what do good conditions for doing design actually look like?
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-02.jpg" alt="Corita Kent’s ten rules for the Immaculate Heart College art department, a hand-lettered list." loading="lazy">
-<figcaption>Corita Kent, Ten Rules, 1967</figcaption>
 </figure>
 
 This is my favourite list of them. I’m sure we all have one. This is from Corita Kent, who taught at an arts college in LA, and captured these in the 60s. They’re quite famous
@@ -41,23 +35,21 @@ What I like:
 
 Rule 1: “Find a place you trust, and then try trusting it for a while.” Designing something new requires leaps of faith, and risk-taking, and trust. To me, this is about the need for an environment where those things are safe, and encouraged
 
-Rule 7: “The only rule is work.” Designing something new requires getting stuck in. Most problems we’re working on in institutions like the government are highly complex. They are things we DISCOVER solutions to, and it’s impossible to define them upfront. You need to try, and take it one step at a time. To me, this is about some good practice from the tech world – start with an MVP, trust the process a little bit, and have a bias for optimism
+Rule 7: “The only rule is work. If you work it will lead to something” Designing something new requires getting stuck in. Most problems we’re working on in institutions like the government are highly complex. They are things we discover solutions to, and it’s impossible to define them upfront. You need to try, and take it one step at a time
 
-I love this image, and use it often. That’s a benchmark for the conditions design work needs
+I love this image, and use it often. That’s my benchmark for the conditions design work needs
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-03.jpg" alt="Photograph of a building on Whitehall, with a Whitehall SW1 street sign." loading="lazy">
 </figure>
 
-BUT, I work in an organisation that really wasn’t built for this stuff
-
-It was built for risk management, cost/benefit ratios, RDEL, CDEL, policy papers. It’s brilliant, and effective, but it is not a user-centred product organisation – and it’s important that it becomes one, if it is to deliver things that meet people’s needs
+BUT, I work in an organisation that really wasn’t built for this stuff. It’s brilliant and vital and effective, but it needs to be a more user-centred organisation to deliver things that meet people’s needs
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-04.jpg" alt="The GOV.UK app icon." loading="lazy">
 </figure>
 
-… I head up a design team responsible for a major new front-door to all public services – the GOV.UK app. It’s been live for about a year, and we’re learning lots every day
+I head up a design team responsible for a major new front-door to all public services: the GOV.UK app. It’s been in public beta for over a year, and we’re learning lots every day
 
 It’s a rare opportunity to imagine and deliver a brand-new experience of government for everyone in the UK: one that’s personal to you, where you don’t have to repeat yourself, where we are proactively delivering services that you need. Much like you’re used to from other things you interact with in your daily life
 
@@ -83,14 +75,13 @@ The first shift is that making things on the internet is getting faster, despite
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-08.jpg" alt="Cover of the book ‘Have you printed it out?’ by Fraser Muggeridge Studio." loading="lazy">
-<figcaption>Have you printed it out? by Fraser Muggeridge Studio</figcaption>
 </figure>
 
 This is a book by Fraser Muggeridge, a tutor of mine at art school and an amazing graphic designer. It’s full of off-cuts, print tests and experiments: the things you make on the way to making something.
 
 Early on he taught me that if you’re making a book or a poster, you print it out, early. You look at it from different sides, feel it, check its real size, show it to people. Once it’s a thing you can show, your conversations get so much better
 
-So if our tooling becomes more powerful – that’s useful. We can build our ideas much, much faster. We can test them. We can feel things for real. And if we need to invent a whole lot of new things, that’s pretty useful
+So if our tooling becomes more powerful – that’s useful. We can build our ideas much, much faster. We can test them. We can feel things for real. And since we need to invent a whole lot of new things, that’s pretty useful
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-09.jpg" alt="Slide listing: prototyping environments, interactive experience maps, persona switching and simulating, micro-interactions, design engineering, conversation design, design delivery." loading="lazy">
@@ -118,10 +109,9 @@ This is a really profound change: leading a design team through them is challeng
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-11.jpg" alt="Still from a speculative film made with Superflux: a gig worker on a sofa with a laptop." loading="lazy">
-<figcaption>Still from speculative design work with Superflux</figcaption>
 </figure>
 
-To work out what to do, we are using prototyping: to demystify this complexity, and to ask better questions about what to do next
+To work out what to do, we have been using prototyping: to demystify this complexity, and to ask better questions about what to do next
 
 This is some speculative design work we did with Superflux
 
@@ -131,7 +121,6 @@ Here is a clip from the one about work – it’s showing a gig worker using per
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-12.jpg" alt="Still from a speculative film made with Superflux: a woman on a sofa looking at her phone." loading="lazy">
-<figcaption>Still from speculative design work with Superflux</figcaption>
 </figure>
 
 Here is another one – a woman choosing school for her child, and working with a government agent to understand what’s best for her child
@@ -142,13 +131,13 @@ These have been enormously helpful in homing in on HUMAN IMPACT in conversations
 <img src="/img/leading-design-2026/slide-13.jpg" alt="Slide listing six kinds of making and the question each answers: Demo (what are we working towards?), Prototype (what does it feel like to use this?), Proof of concept (can this work?), Design fiction (what could this become?), Map (how does this fit into people’s lives?), Experiment (does this work at scale?)." loading="lazy">
 </figure>
 
-Big institutions often suffer from an imagination bottleneck: it’s so hard to imagine otherwise, and to bring a different perspective to a problem.
+Big institutions often suffer from an imagination bottleneck: it’s so hard to imagine otherwise, and to bring a different perspective to a problem
 
-Designers can break through it. We speak the language of images, so we can show new ways of doing things more clearly than most.
+Designers can break through it. We speak the language of images, so we can show new ways of doing things more clearly than most
 
-But now that anyone can make something, the skill is making the right thing, at the right time, for the right purpose. That starts with a more precise vocabulary. We call nearly all of it “a prototype”, but a director hears “nearly built”, an engineer hears “throwaway”, and a researcher hears “something to test”.
+But now that anyone can make something, the skill is making the right thing, at the right time, for the right purpose. That starts with a more precise vocabulary
 
-So here are six things we make at work, and the question each one answers. Begin with the question, then pick the word.
+So here are six things we make at work, and the question each one answers
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-14.jpg" alt="Section title: Culture." loading="lazy">
@@ -158,18 +147,19 @@ So here are six things we make at work, and the question each one answers. Begin
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-15.jpg" alt="Table of pioneers, settlers and town planners, comparing their output, mindset, what they measure and what they optimise for." loading="lazy">
-<figcaption>Adapted from Simon Wardley’s pioneers, settlers and town planners</figcaption>
 </figure>
 
 First of all, make sure you are hiring the right people
 
-This is such a vital framework that I refer to all the time. It’s normally used in agile delivery circles, but I adapted it to design. It proposes that there are three different personality types, mindsets, and operational stages – pioneers, settlers, town planners. Sometimes they’re just a hat you put on, sometimes you are fundamentally one or the other – it depends.
+This is such a vital framework that I refer to all the time. It’s normally used in agile delivery circles, but I adapted it to design. It proposes that there are three different personality types, mindsets, or operational stages – pioneers, settlers, town planners. Sometimes they’re just a hat you put on, sometimes you are fundamentally one or the other
 
 What does it look like in design?
 
-- Pioneers are brilliant. They will make provocations and sketches, and optimise for LEARNING and TRANSFORMATION over delivery or adoption
-- Settlers are brilliant. They will take their beginnings and turn them into products and features. They will obsess over feedback loops, and delivery
-- Town planners are brilliant. They will expand your impact across the entire ecosystem with design systems and standards
+Pioneers are brilliant. They will make provocations and sketches, and optimise for LEARNING and TRANSFORMATION over delivery or adoption
+
+Settlers are brilliant. They will take their beginnings and turn them into products and features. They will obsess over feedback loops, and delivery
+
+Town planners are brilliant. They will expand your impact across the entire ecosystem with design systems and standards
 
 I am showing this because it’s helpful to think about this when building your design team
 
@@ -177,24 +167,23 @@ I want to propose that you really, really need pioneers right now – especially
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-16.jpg" alt="Still from a film about people using a small urban space, with a yellow taxi nearby." loading="lazy">
-<figcaption>Still from The Social Life of Small Urban Spaces (1980), William H. Whyte</figcaption>
 </figure>
 
-So, you’ve got some pioneers in, and you want them to start making amazing, transformative things…
+So, you’ve got some pioneers in, and you want them to start making amazing, transformative things
 
 You need to structure your design team in ways that will enable them to do that – you need a design studio
 
-This is a short GIF from a film called ‘The Social Life of Small Urban Spaces’ that’s a study of urban design
+This is a short clip from a film called ‘The Social Life of Small Urban Spaces’ that’s a study of urban design
 
 It shows people approaching a public space, moving chairs about, ignoring them, gently nudging them
 
 And these behaviours change. Over time. Sometimes you get a say, sometimes not
 
-GOOD STRUCTURE is one that maps most closely to how your products meet people. That’s it
+Good structure is one that maps most closely to how your products meet people. That’s it
 
 You need to group teams according to what users are most likely to see to prevent Conway’s law
 
-Designers need fluid setups. You need to reorganise. You need to form horizontals.
+Designers need fluid setups. You need to reorganise. You need to form horizontals
 
 For that, you need a constant of a studio
 
@@ -254,13 +243,13 @@ We called them ‘experience missions’
 
 Second, build a place where you can discuss it
 
-Ours is called Experience Council. It’s got a terms of reference and is attended by most senior directors in the org
+Ours is called Experience Council. We’re still figuring out how it works, but it’s attended by most senior directors in the org
 
-For the first council meeting, I commissioned a single deep dive – basically for a team to explore what is ideal UX for our proactive comms patterns
+For the first council meeting, I commissioned a single deep dive: for a team to explore what is ideal UX for our proactive comms patterns
 
 They made a recommendation to consolidate a few things. No product team would ever have been incentivised to accept it. We needed to create a new place
 
-A few days later, it got merged
+A few days later, product roadmaps changed
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-21.jpg" alt="A tweet from British GQ listing what a person can do: chair a meeting, draft a minute, lead a team, hold a press conference, stay calm in an interview. ‘Those skills look simple, but they’re not, and they’re vital.’ The person’s name is replaced by a label reading Kuba." loading="lazy">
@@ -270,11 +259,10 @@ You need to get into the messiness of governance
 
 Your organisation is a slog of a thing, with multiple steering groups and boards and politics and all sorts of other stuff
 
-You, as a design leader, need to show that you can work this. This tweet was originally about a certain ex-prime minister, but I found it quite funny – I obviously can’t do most of those things – but the premise of WORK THE ORG is important if you want your team to show up credibly
+You, as a design leader, need to show that you can work this. You need to work the org, and it is important if you want your team to be able to work strategically
 
 <figure class="slide">
 <img src="/img/leading-design-2026/slide-22.jpg" alt="Two hands held up as if framing a view, against a blue background." loading="lazy">
-<figcaption>Yves Klein, la révolution bleue (2006)</figcaption>
 </figure>
 
 But interestingly, you also kind of become a curator
@@ -285,8 +273,4 @@ If you do your job well, after your first few meetings – more people will care
 
 And bit by bit, you will make change
 
-<figure class="slide">
-<img src="/img/leading-design-2026/slide-24.jpg" alt="Closing slide. Practice: prototype across the stack to shape strategy and influence delivery. Culture: hire pioneers and make it easy for them to work across boundaries. Governance: give experience decisions a home, and make it more people’s problem." loading="lazy">
-</figure>
-
-Thank you so much for listening.
+Thanks for listening ❣️

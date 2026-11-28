@@ -87,7 +87,7 @@ a:hover, .postlist-title a {
 }
 .slide img {
   display: block;
-  width: 100%;
+  width: 50%;
   height: auto;
   border: 1px solid #ddd;
 }
